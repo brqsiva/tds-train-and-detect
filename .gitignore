@@ -1,0 +1,30 @@
+# Virtual environment
+venvtnd/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Python environment / secrets
+*.env
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
